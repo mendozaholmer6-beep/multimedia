@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE PencilDocument>
+<document>
+  <projectdata>
+    <currentFrame value="5"/>
+    <currentColor g="0" r="128" b="0" a="255"/>
+    <currentLayer value="0"/>
+    <currentView m11="1" dy="0" dx="0" m12="0" m22="1" m21="0"/>
+    <fps value="7"/>
+    <isLoop value="false"/>
+    <isRangedPlayback value="false"/>
+    <markInFrame value="1"/>
+    <markOutFrame value="10"/>
+  </projectdata>
+  <object>
+    <layer id="1" type="5" height="600" width="800" visibility="1" name="Capa de Cámara">
+      <camera r="0" frame="1" dy="0" dx="0" s="1"/>
+    </layer>
+    <layer id="2" type="1" visibility="1" name="Capa Bitmap">
+      <image src="002.005.png" topLeftY="-146" opacity="1" frame="5" topLeftX="-356"/>
+      <image src="002.004.png" topLeftY="-309" opacity="1" frame="4" topLeftX="-470"/>
+      <image src="002.003.png" topLeftY="-291" opacity="1" frame="3" topLeftX="-416"/>
+      <image src="002.002.png" topLeftY="-301" opacity="1" frame="2" topLeftX="-434"/>
+      <image src="002.001.png" topLeftY="-309" opacity="1" frame="1" topLeftX="-410"/>
+    </layer>
+  </object>
+  <version>0.7.0.939</version>
+</document>

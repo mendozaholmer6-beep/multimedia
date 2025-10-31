@@ -1,0 +1,27 @@
+<!DOCTYPE PencilPalette>
+<palette>
+  <Color green="0" red="0" name="Negro" blue="0" alpha="255"/>
+  <Color green="0" red="255" name="Rojo" blue="0" alpha="255"/>
+  <Color green="0" red="128" name="Rojo Oscuro" blue="0" alpha="255"/>
+  <Color green="128" red="255" name="Naranja" blue="0" alpha="255"/>
+  <Color green="64" red="128" name="Naranja Oscuro" blue="0" alpha="255"/>
+  <Color green="255" red="255" name="Amarillo" blue="0" alpha="255"/>
+  <Color green="128" red="128" name="Amarillo Oscuro" blue="0" alpha="255"/>
+  <Color green="255" red="0" name="Verde" blue="0" alpha="255"/>
+  <Color green="128" red="0" name="Verde Oscuro" blue="0" alpha="255"/>
+  <Color green="255" red="0" name="Cian" blue="255" alpha="255"/>
+  <Color green="128" red="0" name="Cian Oscuro" blue="128" alpha="255"/>
+  <Color green="0" red="0" name="Azul" blue="255" alpha="255"/>
+  <Color green="0" red="0" name="Azul Oscuro" blue="128" alpha="255"/>
+  <Color green="255" red="255" name="Blanco" blue="255" alpha="255"/>
+  <Color green="220" red="220" name="Gris Muy Claro" blue="229" alpha="255"/>
+  <Color green="192" red="192" name="Gris Claro" blue="192" alpha="255"/>
+  <Color green="160" red="160" name="Gris" blue="164" alpha="255"/>
+  <Color green="128" red="128" name="Gris Oscuro" blue="128" alpha="255"/>
+  <Color green="227" red="255" name="Amarillo-Naranja Pálido" blue="187" alpha="255"/>
+  <Color green="196" red="221" name="Amarillo Naranja Grisáceo Pálido" blue="161" alpha="255"/>
+  <Color green="214" red="255" name="Amarillo Naranja" blue="156" alpha="255"/>
+  <Color green="174" red="207" name="Amarillo Naranja Grisáceo" blue="127" alpha="255"/>
+  <Color green="198" red="255" name="Amarillo Naranja Claro" blue="116" alpha="255"/>
+  <Color green="177" red="227" name="Amarillo Naranja Grisáceo claro" blue="105" alpha="255"/>
+</palette>
